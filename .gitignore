@@ -1,0 +1,4 @@
+*.pak
+_metadata/
+Thumbs.db
+desktop.ini

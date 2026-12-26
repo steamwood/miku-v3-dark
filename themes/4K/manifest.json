@@ -1,0 +1,130 @@
+{
+  "manifest_version": 3,
+  "name": "Hatsune Miku V3 Dark | 4K",
+  "version": "5.0.0",
+  "description": "极夜声库 · 初音未来 V3 深色主题 · 3840x2160 / 150% · Unofficial fan theme. Hatsune Miku © Crypton Future Media, INC.",
+  "theme": {
+    "colors": {
+      "frame": [
+        16,
+        48,
+        56
+      ],
+      "frame_inactive": [
+        16,
+        30,
+        39
+      ],
+      "toolbar": [
+        27,
+        42,
+        51
+      ],
+      "toolbar_text": [
+        222,
+        235,
+        239
+      ],
+      "bookmark_text": [
+        222,
+        235,
+        239
+      ],
+      "toolbar_button_icon": [
+        120,
+        226,
+        219
+      ],
+      "tab_text": [
+        222,
+        235,
+        239
+      ],
+      "tab_background_text": [
+        184,
+        214,
+        218
+      ],
+      "tab_background_text_inactive": [
+        142,
+        172,
+        178
+      ],
+      "background_tab": [
+        13,
+        30,
+        39
+      ],
+      "background_tab_inactive": [
+        14,
+        26,
+        34
+      ],
+      "omnibox_background": [
+        11,
+        22,
+        31
+      ],
+      "omnibox_text": [
+        227,
+        243,
+        245
+      ],
+      "ntp_background": [
+        11,
+        18,
+        25
+      ],
+      "ntp_text": [
+        227,
+        241,
+        245
+      ],
+      "ntp_link": [
+        120,
+        226,
+        219
+      ],
+      "ntp_header": [
+        120,
+        226,
+        219
+      ]
+    },
+    "images": {
+      "theme_ntp_background": {
+        "100": "i/ntp_background.png",
+        "200": "i/ntp_background@2x.png"
+      },
+      "theme_ntp_attribution": {
+        "100": "i/ntp_attribution.png",
+        "200": "i/ntp_attribution@2x.png"
+      },
+      "theme_frame": {
+        "100": "i/frame.png",
+        "200": "i/frame@2x.png"
+      },
+      "theme_frame_inactive": {
+        "100": "i/frame_inactive.png",
+        "200": "i/frame_inactive@2x.png"
+      },
+      "theme_frame_overlay": {
+        "100": "i/frame_overlay.png",
+        "200": "i/frame_overlay@2x.png"
+      },
+      "theme_frame_overlay_inactive": {
+        "100": "i/frame_overlay_inactive.png",
+        "200": "i/frame_overlay_inactive@2x.png"
+      },
+      "theme_toolbar": {
+        "100": "i/toolbar.png",
+        "200": "i/toolbar@2x.png"
+      }
+    },
+    "properties": {
+      "ntp_background_alignment": "top right",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}
