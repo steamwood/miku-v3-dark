@@ -2,7 +2,9 @@
 
 一款为桌面版 Google Chrome 设计的深色主题。墨蓝色背景上，细窄的青色声波从左侧的钢琴卷帘延伸到初音的发梢。打开网页后，标签栏上还能看到扶耳唱歌的小初音和红色的「01」。
 
-![极夜声库 v5.0.2 在 Chrome 的 2K 实机截图](previews/2K.png)
+![极夜声库 v5.0.2 新标签页主视觉](previews/demo/2K.png)
+
+主视觉中的网站快捷方式仅作示意。安装主题不会更改你的快捷方式或书签。
 
 ## v5.0.2 · 音轨
 
@@ -16,11 +18,11 @@
 
 按 Windows 的显示分辨率和缩放比例选择下载。三版均保留 Chrome 原生新标签页，不含脚本，不申请网页访问权限。
 
-| 主题包 | 分辨率 | 建议缩放 | 预览 |
-| --- | --- | --- | --- |
-| [下载 4K](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-4K.zip) | 3840 × 2160 | 150% | [原图](previews/4K.png) |
-| [下载 2K](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-2K.zip) | 2560 × 1440 | 100% | [原图](previews/2K.png) |
-| [下载 1080p](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-1080p.zip) | 1920 × 1080 | 100% | [原图](previews/1080p.png) |
+| 主题包 | 分辨率 | 建议缩放 | 主视觉 | 实机截图 |
+| --- | --- | --- | --- | --- |
+| [下载 4K](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-4K.zip) | 3840 × 2160 | 150% | [查看](previews/demo/4K.png) | [查看](previews/4K.png) |
+| [下载 2K](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-2K.zip) | 2560 × 1440 | 100% | [查看](previews/demo/2K.png) | [查看](previews/2K.png) |
+| [下载 1080p](https://github.com/steamwood/miku-v3-dark/releases/latest/download/Miku-V3-Dark-1080p.zip) | 1920 × 1080 | 100% | [查看](previews/demo/1080p.png) | [查看](previews/1080p.png) |
 
 4K 包同时提供 1× 和 2× 图片资源。4K 在 150% 缩放下与 2K 在 100% 缩放下拥有相同的逻辑宽度。其他缩放比例可参考实际可用宽度选择。最大化窗口时构图最完整，窄窗口或大量标签可能遮住部分装饰。
 
@@ -33,7 +35,7 @@
 
 从旧版更新时，将新版解压到新文件夹，再按上面的步骤加载。保留旧文件夹即可随时切回。[所有发行版本及 SHA-256 校验文件](https://github.com/steamwood/miku-v3-dark/releases)
 
-预览图来自独立测试窗口，书签使用示例内容。搜索框、快捷方式、书签和工具栏按钮由 Chrome 和个人设置决定。使用替换新标签页的扩展时，背景可能不显示。
+实机截图来自独立测试窗口，书签使用示例内容。搜索框、快捷方式、书签和工具栏按钮由 Chrome 和个人设置决定。使用替换新标签页的扩展时，背景可能不显示。
 
 ## 素材与署名
 
