@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Hatsune Miku V3 Dark | 2K",
-  "version": "5.0.0",
+  "name": "Hatsune Miku V3 Dark | 2K · 音轨",
+  "version": "5.0.2",
   "description": "极夜声库 · 初音未来 V3 深色主题 · 2560x1440 / 100% · Unofficial fan theme. Hatsune Miku © Crypton Future Media, INC.",
   "theme": {
     "colors": {
@@ -16,9 +16,9 @@
         39
       ],
       "toolbar": [
-        27,
-        42,
-        51
+        23,
+        41,
+        50
       ],
       "toolbar_text": [
         222,
@@ -36,14 +36,14 @@
         219
       ],
       "tab_text": [
-        222,
-        235,
-        239
+        255,
+        255,
+        255
       ],
       "tab_background_text": [
-        184,
-        214,
-        218
+        159,
+        188,
+        197
       ],
       "tab_background_text_inactive": [
         142,
@@ -51,9 +51,9 @@
         178
       ],
       "background_tab": [
-        13,
-        30,
-        39
+        9,
+        22,
+        31
       ],
       "background_tab_inactive": [
         14,
